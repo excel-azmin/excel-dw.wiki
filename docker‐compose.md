@@ -11,9 +11,9 @@ services:
         constraints:
           - node.labels.frappe-node.data == true
     environment:
-      POSTGRES_DB: excel_dw
-      POSTGRES_PASSWORD: EtL1deASE1sLC0rP
-      POSTGRES_USER: excel
+      POSTGRES_DB: superset
+      POSTGRES_PASSWORD: superset
+      POSTGRES_USER: superset
     networks:
       - excel-dw-network
     volumes:
